@@ -1,0 +1,13 @@
+
+{
+  "name": "orsobot",
+  "version": "1.0.0",
+  "description": "OrsoBot ✨ - Bot Discord per coppie",
+  "main": "OrsoBot.js",
+  "scripts": {
+    "start": "node OrsoBot.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.19.3"
+  }
+}
